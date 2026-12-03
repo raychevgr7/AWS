@@ -1,6 +1,6 @@
 # AWS Java Training Project
 
-A personal Java learning project that explores the AWS SDK through automated examples for Amazon S3 and Amazon SQS. It was originally created as a training exercise and is preserved here as a portfolio artifact.
+A personal Java learning project created around 2022 during my training at Estafet. It explores the AWS SDK through automated examples for Amazon S3 and Amazon SQS and is preserved here as a portfolio artifact.
 
 ## What it demonstrates
 
