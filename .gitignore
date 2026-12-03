@@ -1,0 +1,19 @@
+# Build output
+target/
+
+# IDE files
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+
+# Runtime downloads and logs
+src/test/resources/download/
+*.log
+
+# Local AWS configuration and credentials
+.aws/
+*.pem
+*.key
+.env
